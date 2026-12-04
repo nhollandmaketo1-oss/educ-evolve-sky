@@ -87,7 +87,6 @@ export function UtilisateursModule() {
             <thead><tr className="bg-secondary text-muted-foreground">
               <th className="text-left px-4 py-3 font-medium">Photo</th>
               <th className="text-left px-4 py-3 font-medium">Identifiant</th>
-              <th className="text-left px-4 py-3 font-medium">Mot de passe</th>
               <th className="text-left px-4 py-3 font-medium">Nom</th>
               <th className="text-left px-4 py-3 font-medium">Poste</th>
               <th className="text-left px-4 py-3 font-medium">Téléphone</th>
@@ -103,7 +102,6 @@ export function UtilisateursModule() {
                     </div>
                   </td>
                   <td className="px-4 py-3 font-medium">{u.username}</td>
-                  <td className="px-4 py-3 font-mono text-xs">{u.password || "—"}</td>
                   <td className="px-4 py-3">{u.display_name}</td>
                   <td className="px-4 py-3 text-muted-foreground">{u.poste || "—"}</td>
                   <td className="px-4 py-3 text-muted-foreground">{u.telephone || "—"}</td>
